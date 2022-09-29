@@ -7,6 +7,9 @@
 
 ### Human vision
 * How does the brain process vision?  https://www.tutis.ca/Senses/
+* What is the texture of human thought? 
 
 ### Computer vision
 
+### Hearing and sound
+* What is a sound logo? https://soundlogo.wikimedia.org/
