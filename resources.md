@@ -12,7 +12,7 @@
 ### Human hearing and echolocation
 * Can humans learn to echolocate? [People Can Learn Echolocation in Ten Weeks](https://www.smithsonianmag.com/smart-news/study-shows-people-can-learn-echolocation-ten-weeks-180977889/)
 * Interview with an expert echolocator. [Batman - This American Life](https://www.thisamericanlife.org/544/batman)
-* How do humans localise sound? [Chapter 12 - Sound Localization](https://courses.washington.edu/psy333/lecture_pdfs/chapter12_SoundLocalization.pdf) taken from the course [Psychology 333 Sensation and Perception, Winter 2008 (University of Washington)](https://courses.washington.edu/psy333/) 
+* How do humans localise sound? [Chapter 12 - Sound Localization](https://courses.washington.edu/psy333/lecture_pdfs/chapter12_SoundLocalization.pdf) from [Psychology 333 Sensation and Perception, Winter 2008 (University of Washington)](https://courses.washington.edu/psy333/) 
 
 ### Object representation
 * How do signs and symbols imply meaning? https://kit.exposingtheinvisible.org/en/what/signs-symbols.html
