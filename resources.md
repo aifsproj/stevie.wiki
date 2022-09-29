@@ -15,5 +15,4 @@
 * Some ideas at the heart of cognitive science through the lens of representation in maths, art and music: If life can grow out of the formal chemical substrate of the cell, if consciousness can emerge out of a formal system of firing neurons, then so too will computers attain human-like intelligence? [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
 * What is a sound logo? https://soundlogo.wikimedia.org/
 
-`<p>`
-> ![quote-helenkeller-14x14-wood_2](https://user-images.githubusercontent.com/114656239/193013512-e2463255-e6bf-48c8-8ff5-b83a2f2a67f7.jpg)
+'![quote-helenkeller-14x14-wood_2](https://user-images.githubusercontent.com/114656239/193013512-e2463255-e6bf-48c8-8ff5-b83a2f2a67f7.jpg)'
