@@ -4,6 +4,6 @@
 
 
 ### Human vision
-* https://www.tutis.ca/Senses/
+* How does the brain process vision? https://www.tutis.ca/Senses/
 
 ### Computer vision
