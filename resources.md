@@ -21,7 +21,7 @@
 * Structure and aesthetics in music. [Bobby McFerrin - Ave Maria](https://youtu.be/14LcvpXmb74)
 * Library of over 500,000 sounds. https://freesound.org/browse/
 
-### Visual dialog
+### Vision and language
 * Can an AI converse in natural language about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
 * What is the difference between AI providing captions vs answering questions about visual content? [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
 
