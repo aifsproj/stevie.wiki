@@ -24,8 +24,8 @@
 * Library of free sounds. https://freesound.org/browse/
 
 ### Visual dialog
-* Can an AI dialog with humans in natural language about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
-* What is the difference between AI providing captions vs answering questions? [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
+* Can an AI dialog in natural language about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
+* What is the difference between AI providing captions vs answering questions about visual content? [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
 
 
 > ![quote-helenkeller-14x14-wood_2](https://user-images.githubusercontent.com/114656239/193013512-e2463255-e6bf-48c8-8ff5-b83a2f2a67f7.jpg)
