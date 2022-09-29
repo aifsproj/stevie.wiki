@@ -1,7 +1,3 @@
-> THE BEST AND MOST BEAUTIFUL THINGS IN THE WORLD CANNOT BE SEEN OR EVEN TOUCHED – THEY MUST BE FELT WITH THE HEART. 
->
-> – HELEN KELLER –
->
 > ![photo-sound-wave-1](https://user-images.githubusercontent.com/114656239/193000726-8300d9f9-534a-43bc-ae23-4373e534900b.jpg)
 
 ### Human vision
@@ -18,3 +14,7 @@
 * How do signs and symbols imply meaning? https://kit.exposingtheinvisible.org/en/what/signs-symbols.html
 * Some ideas at the heart of cognitive science through the lens of representation in maths, art and music: If life can grow out of the formal chemical substrate of the cell, if consciousness can emerge out of a formal system of firing neurons, then so too will computers attain human-like intelligence? [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
 * What is a sound logo? https://soundlogo.wikimedia.org/
+
+> THE BEST AND MOST BEAUTIFUL THINGS IN THE WORLD CANNOT BE SEEN OR EVEN TOUCHED – THEY MUST BE FELT WITH THE HEART. 
+>
+> – HELEN KELLER –
