@@ -7,9 +7,7 @@
 
 ### Computer vision
 * Can a wearable device provide on the fly OCR and object detection? [Saqib Shaikh : Microsoft Developer Can 'See' Using Artificial Intelligence Headset](https://youtu.be/y5bktGGkd9w)
-* Can a blind man write and debug code? [How A Blind Developer Uses Visual Studio](https://youtu.be/94swlF55tVc)
 * What kind of visual tasks can an AI currently do? [Seeing AI App from Microsoft](https://www.microsoft.com/en-us/ai/seeing-ai)
-* Seeing AI story. [Seeing AI - Microsoft Garage](https://www.microsoft.com/en-us/garage/wall-of-fame/seeing-ai/)
 
 ### Human hearing and echolocation
 * Can humans learn to echolocate? [People Can Learn Echolocation in Ten Weeks](https://www.smithsonianmag.com/smart-news/study-shows-people-can-learn-echolocation-ten-weeks-180977889/)
