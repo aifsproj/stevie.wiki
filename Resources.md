@@ -6,4 +6,4 @@
 ### Human vision
 * https://www.tutis.ca/Senses/
 
-### Human vision
+### Computer vision
