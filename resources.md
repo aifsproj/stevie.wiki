@@ -7,7 +7,7 @@
 
 ### Human vision
 * How does the brain process vision?  https://www.tutis.ca/Senses/
-* What is the texture of human thought? 
+* What is the texture of human thought?  [Alexander Luria - The man with a shattered world (1971)](https://github.com/aifsproj/stevie/raw/main/Alexander%20Luria%20-%20The%20man%20with%20a%20shattered%20world%20-%20Harvard%20University%20Press%20(1971).pdf)
 
 ### Computer vision
 
