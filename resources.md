@@ -1,4 +1,4 @@
-> ![photo-sound-wave-1](https://user-images.githubusercontent.com/114656239/193000726-8300d9f9-534a-43bc-ae23-4373e534900b.jpg)
+![photo-sound-wave-1](https://user-images.githubusercontent.com/114656239/193000726-8300d9f9-534a-43bc-ae23-4373e534900b.jpg)
 
 ### Human vision
 * How does the brain process vision? [Visual Perception of Objects](https://www.tutis.ca/Senses/L3VisualObjects/L3VisualObjectsCanvas.html) from [The Physiology of the Senses - Transformations for Perception and Action](https://www.tutis.ca/Senses/)
@@ -27,4 +27,4 @@
 * What is the difference between AI providing captions vs answering questions about visual content? [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
 
 
-> ![quote-helenkeller-14x14-wood_2](https://user-images.githubusercontent.com/114656239/193013512-e2463255-e6bf-48c8-8ff5-b83a2f2a67f7.jpg)
+![quote-helenkeller-14x14-wood_2](https://user-images.githubusercontent.com/114656239/193013512-e2463255-e6bf-48c8-8ff5-b83a2f2a67f7.jpg)
