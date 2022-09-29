@@ -8,11 +8,14 @@
 *
 
 ### Human hearing and echolocation
-* 
+* Can humans learn to echolocate? [People Can Learn Echolocation in Ten Weeks](https://www.smithsonianmag.com/smart-news/study-shows-people-can-learn-echolocation-ten-weeks-180977889/)
+* Interview with an expert echolocator. [Batman - This American Life](https://www.thisamericanlife.org/544/batman)
+* How do humans localise sound? [Chapter 12 - Sound Localization](https://courses.washington.edu/psy333/lecture_pdfs/chapter12_SoundLocalization.pdf) taken from the course [Psychology 333 Sensation and Perception, Winter 2008 (University of Washington)](https://courses.washington.edu/psy333/) 
 
 ### Object representation
 * How do signs and symbols imply meaning? https://kit.exposingtheinvisible.org/en/what/signs-symbols.html
-* Some ideas at the heart of cognitive science through the lens of representation in maths, art and music: If life can grow out of the formal chemical substrate of the cell, if consciousness can emerge out of a formal system of firing neurons, then so too will computers attain human-like intelligence? [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
+* Exploration of cognitive science through maths, art and music. Question: If life can grow out of the formal chemical substrate of the cell, if consciousness can emerge out of a formal system of firing neurons, then so too will computers attain human-like intelligence? [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
 * What is a sound logo? https://soundlogo.wikimedia.org/
+* Library of free sounds. https://freesound.org/browse/
 
 > ![quote-helenkeller-14x14-wood_2](https://user-images.githubusercontent.com/114656239/193013512-e2463255-e6bf-48c8-8ff5-b83a2f2a67f7.jpg)
