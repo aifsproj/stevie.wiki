@@ -5,7 +5,10 @@
 * What is the texture of human thought?  [Alexander Luria - The man with a shattered world (1971)](https://github.com/aifsproj/stevie/raw/main/Alexander%20Luria%20-%20The%20man%20with%20a%20shattered%20world%20-%20Harvard%20University%20Press%20(1971).pdf)
 
 ### Computer vision
-*
+* Can a wearable device provide on the fly OCR and object detection? [Saqib Shaikh : Microsoft Developer Can 'See' Using Artificial Intelligence Headset](https://youtu.be/y5bktGGkd9w)
+* Can a blind man write and debug code? [How A Blind Developer Uses Visual Studio](https://youtu.be/94swlF55tVc)
+* What kind of visual tasks can an AI currently do? [Seeing AI App from Microsoft](https://www.microsoft.com/en-us/ai/seeing-ai)
+* Seeing AI story. [Seeing AI - Microsoft Garage](https://www.microsoft.com/en-us/garage/wall-of-fame/seeing-ai/)
 
 ### Human hearing and echolocation
 * Can humans learn to echolocate? [People Can Learn Echolocation in Ten Weeks](https://www.smithsonianmag.com/smart-news/study-shows-people-can-learn-echolocation-ten-weeks-180977889/)
@@ -15,6 +18,7 @@
 ### Object representation
 * How do signs and symbols imply meaning? https://kit.exposingtheinvisible.org/en/what/signs-symbols.html
 * Exploration of cognitive science through maths, art and music. Question: If life can grow out of the formal chemical substrate of the cell, if consciousness can emerge out of a formal system of firing neurons, then so too will computers attain human-like intelligence? [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
+* Can synaesthesia (mixing of the senses) be induced? [LSD Gives Congenitally Blind Man Synesthesia-Like Hallucinations](https://www.inverse.com/article/43452-lsd-synesthesia-hallucinations-blind-man)
 * What is a sound logo? https://soundlogo.wikimedia.org/
 * Library of free sounds. https://freesound.org/browse/
 
