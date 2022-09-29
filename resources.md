@@ -19,8 +19,7 @@
 * Exploration of cognitive science through maths, art and music. Question: If life can grow out of the formal chemical substrate of the cell, if consciousness can emerge out of a formal system of firing neurons, then so too will computers attain human-like intelligence? [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
 * Can synaesthesia (mixing of the senses) be induced? [LSD Gives Congenitally Blind Man Synesthesia-Like Hallucinations](https://www.inverse.com/article/43452-lsd-synesthesia-hallucinations-blind-man)
 * Structure and aesthetics in music. [Bobby McFerrin - Ave Maria](https://youtu.be/14LcvpXmb74)
-* What is a sound logo? https://soundlogo.wikimedia.org/
-* Library of free sounds. https://freesound.org/browse/
+* Library of over 500,000 sounds. https://freesound.org/browse/
 
 ### Visual dialog
 * Can an AI converse in natural language about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
