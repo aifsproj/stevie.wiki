@@ -2,7 +2,8 @@
 
 ### Human vision
 * How does the brain process vision? [Visual Perception of Objects](https://www.tutis.ca/Senses/L3VisualObjects/L3VisualObjectsCanvas.html) from [The Physiology of the Senses - Transformations for Perception and Action](https://www.tutis.ca/Senses/)
-* What is the texture of human thought?  [Alexander Luria - The man with a shattered world (1971)](https://github.com/aifsproj/stevie/raw/main/Alexander%20Luria%20-%20The%20man%20with%20a%20shattered%20world%20-%20Harvard%20University%20Press%20(1971).pdf)
+* What is the texture of vision? [Alexander Luria - The man with a shattered world (1971)](https://github.com/aifsproj/stevie/raw/main/Alexander%20Luria%20-%20The%20man%20with%20a%20shattered%20world%20-%20Harvard%20University%20Press%20(1971).pdf)
+* Qualia and consciousness. [Phantoms In The Brain (BBC)](https://www.youtube.com/watch?v=sq6u4XVrr58&list=PLZKVuBEK_4i_jgBoRecoUqomBNn2aq-LD) 
 
 ### Computer vision
 * Can a wearable device provide on the fly OCR and object detection? [Saqib Shaikh : Microsoft Developer Can 'See' Using Artificial Intelligence Headset](https://youtu.be/y5bktGGkd9w)
