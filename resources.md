@@ -24,6 +24,8 @@
 ### Vision and language
 * Can an AI converse in natural language about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
 * What is the difference between AI providing captions vs answering questions about visual content? [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
+* Will a machine be able to pass a Turing Test in vision? Currently there's nothing like human intelligence, and there's an amazing app called BeMyEyes that democratizes this for blind and low-vision people. This may be an opportunity for developers to get involved in volunteering for a worthy cause, and provided that consent is obtained, provides practical and realistic data that can be used for training and testing a VQA machine. [Be My Eyes - See the world together](https://www.bemyeyes.com/)
 
+#
 
 ![quote-helenkeller-14x14-wood_2](https://user-images.githubusercontent.com/114656239/193013512-e2463255-e6bf-48c8-8ff5-b83a2f2a67f7.jpg)
