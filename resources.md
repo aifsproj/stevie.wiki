@@ -16,8 +16,9 @@
 
 ### Object representation
 * How do signs and symbols imply meaning? https://kit.exposingtheinvisible.org/en/what/signs-symbols.html
-* Cognitive science through maths, art and music. Exploring how symbols can combine to form patterns, and how patterns can give rise to meaning. [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
 * Can synaesthesia be induced? [LSD Gives Congenitally Blind Man Synesthesia-Like Hallucinations](https://www.inverse.com/article/43452-lsd-synesthesia-hallucinations-blind-man)
+* Cognitive science through maths, art and music. Exploring how symbols can combine to form patterns, and how patterns can give rise to meaning. [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
+* Talk on the role of analogy in cognition. [Analogy as the Core of Cognition](https://youtu.be/n8m7lFQ3njk)
 * Structure and aesthetics in music. [Bobby McFerrin - Ave Maria](https://youtu.be/14LcvpXmb74)
 * Library of over 500,000 sounds. https://freesound.org/browse/
 
