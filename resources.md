@@ -16,7 +16,7 @@
 
 ### Object representation
 * How do signs and symbols imply meaning? https://kit.exposingtheinvisible.org/en/what/signs-symbols.html
-* Exploration of cognitive science through maths, art and music. Question: If life can grow out of the formal chemical substrate of the cell, if consciousness can emerge out of a formal system of firing neurons, then so too will computers attain human-like intelligence? [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
+* Cognitive science through maths, art and music. Exploring how symbols can combine to form patterns, and how patterns can give rise to meaning. [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
 * Can synaesthesia be induced? [LSD Gives Congenitally Blind Man Synesthesia-Like Hallucinations](https://www.inverse.com/article/43452-lsd-synesthesia-hallucinations-blind-man)
 * Structure and aesthetics in music. [Bobby McFerrin - Ave Maria](https://youtu.be/14LcvpXmb74)
 * Library of over 500,000 sounds. https://freesound.org/browse/
@@ -24,7 +24,7 @@
 ### Vision and language
 * Can an AI converse in natural language about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
 * What is the difference between AI providing captions vs answering questions about visual content? [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
-* Will a machine ever be able to pass a Turing Test in visual question answering? So far there is nothing close to human intelligence, and there is an amazing app called BeMyEyes that democratizes this for blind and low-vision people. This may be an opportunity for developers to get involved in volunteering for a worthy cause, and iff consent is obtained, could be a source for real-world data for training and testing a VQA machine. [Be My Eyes - See the world together](https://www.bemyeyes.com/about)
+* Will a machine ever be able to pass a Turing Test in describing visual content? BeMyEyes is a helpful app that democratizes human assistance for blind and low-vision people. By volunteering for this app, we may gain a better understanding of what users need in a VQA machine. [Be My Eyes - See the world together](https://www.bemyeyes.com/about)
 
 #
 
