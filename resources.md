@@ -7,7 +7,7 @@
 
 ### Computer vision
 * Can a wearable device provide on the fly OCR and object detection? [Saqib Shaikh : Microsoft Developer Can 'See' Using Artificial Intelligence Headset](https://youtu.be/y5bktGGkd9w)
-* What kind of visual tasks can an AI do? [Seeing AI App from Microsoft](https://www.microsoft.com/en-us/ai/seeing-ai)
+* What kind of visual tasks can an AI currently do? [Seeing AI App from Microsoft](https://www.microsoft.com/en-us/ai/seeing-ai)
 * Inertial Measurement Units (IMU) can sense position, angulation and calculate speed. [Adafruit 9-DOF Absolute Orientation IMU](https://www.adafruit.com/product/2472)
 
 ### Human hearing and echolocation
