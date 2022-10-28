@@ -6,7 +6,7 @@
 * Qualia and consciousness. [Phantoms In The Brain (BBC)](https://www.youtube.com/watch?v=sq6u4XVrr58&list=PLZKVuBEK_4i_jgBoRecoUqomBNn2aq-LD) 
 
 ### Computer vision
-* Can a wearable device provide on the fly OCR and object detection? [Saqib Shaikh : Microsoft Developer Can 'See' Using Artificial Intelligence Headset](https://youtu.be/y5bktGGkd9w)
+* Can a wearable headset read text and describe objects? [Saqib Shaikh : Microsoft Developer](https://youtu.be/y5bktGGkd9w)
 * What kind of visual tasks can an AI currently do? [Seeing AI App from Microsoft](https://www.microsoft.com/en-us/ai/seeing-ai)
 * Inertial Measurement Units (IMUs) can sense position/orientation. [9-DOF Absolute Orientation IMU](https://www.adafruit.com/product/2472)
 * Can computers understand 3d depth from 2d images? [Scene rendering with GQN](https://www.deepmind.com/blog/neural-scene-representation-and-rendering)
@@ -18,7 +18,7 @@
 
 ### Object representation
 * Can synaesthesia be induced? [LSD Gives Congenitally Blind Man Synesthesia-Like Hallucinations](https://www.inverse.com/article/43452-lsd-synesthesia-hallucinations-blind-man)
-* Cognitive science through maths, art and music (study of symbols, patterns, meaning) [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
+* Study of symbols, patterns and creation of meaning [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
 * Analogy in cognition. [Analogy as the Core of Cognition](https://youtu.be/n8m7lFQ3njk)
 * Structure and aesthetics in music. [Bobby McFerrin - Ave Maria](https://youtu.be/14LcvpXmb74)
 * Library of over 500,000 sounds. https://freesound.org/browse/
