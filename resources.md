@@ -14,7 +14,7 @@
 ### Human hearing and echolocation
 * Can humans learn to echolocate? [People Can Learn Echolocation in Ten Weeks](https://www.smithsonianmag.com/smart-news/study-shows-people-can-learn-echolocation-ten-weeks-180977889/)
 * Interview with an expert echolocator. [Batman - This American Life](https://www.thisamericanlife.org/544/batman)
-* How do humans localise sound? [Chapter 12 - Sound Localization](https://courses.washington.edu/psy333/lecture_pdfs/chapter12_SoundLocalization.pdf) from [Psychology 333 Sensation and Perception, Winter 2008 (University of Washington)](https://courses.washington.edu/psy333/) 
+* How do humans localise sound? [Chapter 12 - Sound Localization](https://courses.washington.edu/psy333/lecture_pdfs/chapter12_SoundLocalization.pdf) from [Psychology 333 Sensation and Perception](https://courses.washington.edu/psy333/) 
 
 ### Object representation
 * Can synaesthesia be induced? [LSD Gives Congenitally Blind Man Synesthesia-Like Hallucinations](https://www.inverse.com/article/43452-lsd-synesthesia-hallucinations-blind-man)
