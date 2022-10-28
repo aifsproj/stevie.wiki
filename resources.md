@@ -8,13 +8,13 @@
 ### Computer vision
 * Can a wearable device provide on the fly OCR and object detection? [Saqib Shaikh : Microsoft Developer Can 'See' Using Artificial Intelligence Headset](https://youtu.be/y5bktGGkd9w)
 * What kind of visual tasks can an AI currently do? [Seeing AI App from Microsoft](https://www.microsoft.com/en-us/ai/seeing-ai)
-* Inertial Measurement Units (IMUs) can sense position, angulation and calculate speed. [9-DOF Absolute Orientation IMU](https://www.adafruit.com/product/2472)
+* Inertial Measurement Units (IMUs) can sense position/orientation. [9-DOF Absolute Orientation IMU](https://www.adafruit.com/product/2472)
 * Can computers understand 3d depth from 2d images? [Scene rendering with GQN](https://www.deepmind.com/blog/neural-scene-representation-and-rendering)
 
 ### Human hearing and echolocation
 * Can humans learn to echolocate? [People Can Learn Echolocation in Ten Weeks](https://www.smithsonianmag.com/smart-news/study-shows-people-can-learn-echolocation-ten-weeks-180977889/)
 * Interview with an expert echolocator. [Batman - This American Life](https://www.thisamericanlife.org/544/batman)
-* How do humans localise sound? [Chapter 12 - Sound Localization](https://courses.washington.edu/psy333/lecture_pdfs/chapter12_SoundLocalization.pdf) from [Psychology 333 Sensation and Perception](https://courses.washington.edu/psy333/) 
+* How do humans localise sound? [Sound Localization](https://courses.washington.edu/psy333/lecture_pdfs/chapter12_SoundLocalization.pdf) from [Psychology 333 Sensation and Perception](https://courses.washington.edu/psy333/) 
 
 ### Object representation
 * Can synaesthesia be induced? [LSD Gives Congenitally Blind Man Synesthesia-Like Hallucinations](https://www.inverse.com/article/43452-lsd-synesthesia-hallucinations-blind-man)
@@ -26,7 +26,7 @@
 
 ### Vision and language
 * Can an AI converse about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
-* Training AI to provide captions vs answer questions about visual content? [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
+* AI providing captions vs answering questions about visual content [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
 * App for blind people to access human volunteers. [Be My Eyes - See the world together](https://www.bemyeyes.com/about)
 
 #
