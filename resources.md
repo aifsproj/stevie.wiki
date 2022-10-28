@@ -18,16 +18,16 @@
 
 ### Object representation
 * Can synaesthesia be induced? [LSD Gives Congenitally Blind Man Synesthesia-Like Hallucinations](https://www.inverse.com/article/43452-lsd-synesthesia-hallucinations-blind-man)
-* Cognitive science through maths, art and music. Exploring how symbols can combine to form patterns, and how patterns can give rise to meaning. [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
+* Cognitive science through maths, art and music (study of symbols, patterns, meaning) [Douglas R. Hofstadter - Gödel, Escher, Bach - An Eternal Golden Braid (1994)](https://github.com/aifsproj/stevie/raw/main/Douglas%20R.%20Hofstadter%20-%20Godel%2C%20Escher%2C%20Bach%20-%20An%20Eternal%20Golden%20Braid%20(1994).pdf)
 * Analogy in cognition. [Analogy as the Core of Cognition](https://youtu.be/n8m7lFQ3njk)
 * Structure and aesthetics in music. [Bobby McFerrin - Ave Maria](https://youtu.be/14LcvpXmb74)
 * Library of over 500,000 sounds. https://freesound.org/browse/
 * Sensory substitution and deep learning. [Collective Intelligence for Deep Learning: A Survey of Recent Developments](https://blog.otoro.net/2022/10/01/collectiveintelligence/)
 
 ### Vision and language
-* Can an AI converse in natural language about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
-* What is the difference between AI providing captions vs answering questions about visual content? [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
-* BeMyEyes connects human volunteers to blind and low-vision people. [Be My Eyes - See the world together](https://www.bemyeyes.com/about)
+* Can an AI converse about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
+* Training AI to provide captions vs answer questions about visual content? [VQA: Visual Question Answering](https://arxiv.org/pdf/1505.00468.pdf)
+* App for blind people to access human volunteers. [Be My Eyes - See the world together](https://www.bemyeyes.com/about)
 
 #
 ![quote-helenkeller-14x14-wood_2](https://user-images.githubusercontent.com/114656239/193013512-e2463255-e6bf-48c8-8ff5-b83a2f2a67f7.jpg)
