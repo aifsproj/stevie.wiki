@@ -2,13 +2,14 @@
 
 ### Human vision
 * How does the brain process vision? [Visual Perception of Objects](https://www.tutis.ca/Senses/L3VisualObjects/L3VisualObjectsCanvas.html) from [The Physiology of the Senses - Transformations for Perception and Action](https://www.tutis.ca/Senses/)
-* What is the texture of vision? [Alexander Luria - The man with a shattered world (1971)](https://github.com/aifsproj/stevie/raw/main/Alexander%20Luria%20-%20The%20man%20with%20a%20shattered%20world%20-%20Harvard%20University%20Press%20(1971).pdf)
+* What is the nature of vision? [Alexander Luria - The man with a shattered world (1971)](https://github.com/aifsproj/stevie/raw/main/Alexander%20Luria%20-%20The%20man%20with%20a%20shattered%20world%20-%20Harvard%20University%20Press%20(1971).pdf)
 * Qualia and consciousness. [Phantoms In The Brain (BBC)](https://www.youtube.com/watch?v=sq6u4XVrr58&list=PLZKVuBEK_4i_jgBoRecoUqomBNn2aq-LD) 
 
 ### Computer vision
 * Can a wearable device provide on the fly OCR and object detection? [Saqib Shaikh : Microsoft Developer Can 'See' Using Artificial Intelligence Headset](https://youtu.be/y5bktGGkd9w)
 * What kind of visual tasks can an AI currently do? [Seeing AI App from Microsoft](https://www.microsoft.com/en-us/ai/seeing-ai)
 * Inertial Measurement Units (IMUs) can sense position, angulation and calculate speed. [E.g. Adafruit 9-DOF Absolute Orientation IMU](https://www.adafruit.com/product/2472)
+* Can computers understand 3d depth from 2d images? [Scene rendering with GQN](https://www.deepmind.com/blog/neural-scene-representation-and-rendering)
 
 ### Human hearing and echolocation
 * Can humans learn to echolocate? [People Can Learn Echolocation in Ten Weeks](https://www.smithsonianmag.com/smart-news/study-shows-people-can-learn-echolocation-ten-weeks-180977889/)
@@ -21,6 +22,7 @@
 * Analogy in cognition. [Analogy as the Core of Cognition](https://youtu.be/n8m7lFQ3njk)
 * Structure and aesthetics in music. [Bobby McFerrin - Ave Maria](https://youtu.be/14LcvpXmb74)
 * Library of over 500,000 sounds. https://freesound.org/browse/
+* Sensory substitution and deep learning. [Collective Intelligence for Deep Learning: A Survey of Recent Developments](https://blog.otoro.net/2022/10/01/collectiveintelligence/)
 
 ### Vision and language
 * Can an AI converse in natural language about a scene or image? [Visual Dialog | Papers with Code](https://paperswithcode.com/task/visual-dialogue)
